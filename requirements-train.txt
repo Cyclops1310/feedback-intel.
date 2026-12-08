@@ -1,0 +1,10 @@
+# Offline training / export only. Installs CPU torch:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+torch>=2.5
+transformers>=4.50
+datasets>=3.0
+scikit-learn>=1.5
+pandas>=2.2
+pyarrow>=17
+onnx>=1.17
+PyYAML>=6.0

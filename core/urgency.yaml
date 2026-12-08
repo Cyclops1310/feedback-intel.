@@ -1,0 +1,38 @@
+# Urgency is a hand-set heuristic, NOT a learned score:
+#   urgency = clamp(w_neg * P(negative) + w_topic * max_t(topic_weight[t] * P(t)) + w_kw * keyword_hit, 0, 1)
+w_neg: 0.5
+w_topic: 0.3
+w_kw: 0.3
+
+# How much each topic matters for triage (money and lock-outs first).
+topic_weight:
+  billing: 1.0
+  account: 0.9
+  app_bug: 0.8
+  delivery: 0.6
+  support_experience: 0.5
+  product_quality: 0.5
+
+# Case-insensitive substring match; any hit sets keyword_hit = 1.
+keywords:
+  - refund
+  - charged twice
+  - double charged
+  - overcharged
+  - fraud
+  - unauthorized
+  - can't login
+  - cannot login
+  - can't log in
+  - cannot log in
+  - locked out
+  - hacked
+  - data breach
+  - lawyer
+  - legal action
+  - chargeback
+  - cancel my account
+  - never arrived
+  - crash
+  - urgent
+  - asap

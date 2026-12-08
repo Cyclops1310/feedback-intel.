@@ -1,0 +1,9 @@
+[project]
+name = "feedback-intel"
+version = "0.1.0"
+description = "Topic, sentiment and urgency for customer feedback: fine-tuned MiniLM served via ONNX int8 + FastAPI"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

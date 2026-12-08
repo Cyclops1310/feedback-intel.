@@ -1,0 +1,191 @@
+PyTorch_nobatch_bucket: ready in 63s
+
+
+  █ THRESHOLDS 
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 752     23.979996/s
+    checks_succeeded...: 100.00% 752 out of 752
+    checks_failed......: 0.00%   0 out of 752
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=1.3s p(50)=1.31s p(95)=1.55s p(99)=1.6s max=1.62s
+      { expected_response:true }...: avg=1.3s p(50)=1.31s p(95)=1.55s p(99)=1.6s max=1.62s
+    http_req_failed................: 0.00%  0 out of 752
+    http_reqs......................: 752    23.979996/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.3s p(50)=1.31s p(95)=1.55s p(99)=1.6s max=1.62s
+    iterations.....................: 752    23.979996/s
+    vus............................: 11     min=11       max=32
+    vus_max........................: 32     min=32       max=32
+
+    NETWORK
+    data_received..................: 276 kB 8.8 kB/s
+    data_sent......................: 230 kB 7.3 kB/s
+
+
+
+ONNX_fp32_nobatch_bucket: ready in 5s
+
+
+  █ THRESHOLDS 
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1285    41.663506/s
+    checks_succeeded...: 100.00% 1285 out of 1285
+    checks_failed......: 0.00%   0 out of 1285
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=755.59ms p(50)=774.86ms p(95)=949.27ms p(99)=997.68ms max=1.06s
+      { expected_response:true }...: avg=755.59ms p(50)=774.86ms p(95)=949.27ms p(99)=997.68ms max=1.06s
+    http_req_failed................: 0.00%  0 out of 1285
+    http_reqs......................: 1285   41.663506/s
+
+    EXECUTION
+    iteration_duration.............: avg=756.17ms p(50)=775.36ms p(95)=949.43ms p(99)=998.24ms max=1.06s
+    iterations.....................: 1285   41.663506/s
+    vus............................: 32     min=32        max=32
+    vus_max........................: 32     min=32        max=32
+
+    NETWORK
+    data_received..................: 472 kB 15 kB/s
+    data_sent......................: 401 kB 13 kB/s
+
+
+
+ONNX_int8_nobatch_bucket: ready in 3s
+
+
+  █ THRESHOLDS 
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1699    55.239629/s
+    checks_succeeded...: 100.00% 1699 out of 1699
+    checks_failed......: 0.00%   0 out of 1699
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=571.29ms p(50)=588.84ms p(95)=716.29ms p(99)=758.7ms max=790.55ms
+      { expected_response:true }...: avg=571.29ms p(50)=588.84ms p(95)=716.29ms p(99)=758.7ms max=790.55ms
+    http_req_failed................: 0.00%  0 out of 1699
+    http_reqs......................: 1699   55.239629/s
+
+    EXECUTION
+    iteration_duration.............: avg=571.75ms p(50)=589.23ms p(95)=716.69ms p(99)=758.7ms max=790.54ms
+    iterations.....................: 1699   55.239629/s
+    vus............................: 32     min=32        max=32
+    vus_max........................: 32     min=32        max=32
+
+    NETWORK
+    data_received..................: 628 kB 20 kB/s
+    data_sent......................: 527 kB 17 kB/s
+
+
+
+ONNX_int8_batch_nobucket: ready in 6s
+
+
+  █ THRESHOLDS 
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 945     30.532541/s
+    checks_succeeded...: 100.00% 945 out of 945
+    checks_failed......: 0.00%   0 out of 945
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=1.03s p(50)=1.08s p(95)=1.4s  p(99)=1.63s max=1.63s
+      { expected_response:true }...: avg=1.03s p(50)=1.08s p(95)=1.4s  p(99)=1.63s max=1.63s
+    http_req_failed................: 0.00%  0 out of 945
+    http_reqs......................: 945    30.532541/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.03s p(50)=1.08s p(95)=1.41s p(99)=1.63s max=1.63s
+    iterations.....................: 945    30.532541/s
+    vus............................: 32     min=32       max=32
+    vus_max........................: 32     min=32       max=32
+
+    NETWORK
+    data_received..................: 351 kB 11 kB/s
+    data_sent......................: 293 kB 9.5 kB/s
+
+
+
+ONNX_int8_batch_bucket: ready in 3s
+
+
+  █ THRESHOLDS 
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2021    66.493883/s
+    checks_succeeded...: 100.00% 2021 out of 2021
+    checks_failed......: 0.00%   0 out of 2021
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=479.55ms p(50)=478.38ms p(95)=693.61ms p(99)=1.71s max=1.74s
+      { expected_response:true }...: avg=479.55ms p(50)=478.38ms p(95)=693.61ms p(99)=1.71s max=1.74s
+    http_req_failed................: 0.00%  0 out of 2021
+    http_reqs......................: 2021   66.493883/s
+
+    EXECUTION
+    iteration_duration.............: avg=480.05ms p(50)=478.78ms p(95)=693.73ms p(99)=1.71s max=1.74s
+    iterations.....................: 2021   66.493883/s
+    vus............................: 32     min=32        max=32
+    vus_max........................: 32     min=32        max=32
+
+    NETWORK
+    data_received..................: 749 kB 25 kB/s
+    data_sent......................: 632 kB 21 kB/s
+
+
+
+# Serving benchmark
+
+_Generated by `python -m bench.run_benchmark`. Do not edit by hand._
+
+- load: k6, 32 closed-loop virtual users, 30s per variant, 1 text per request, texts sampled from the test set (`bench/payload.json`)
+- server: 1 uvicorn process, 6 intra-op threads, MAX_BATCH=32, MAX_WAIT_MS=5
+- machine: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel, 12 logical CPUs, 8 GB RAM, Windows, on AC power; k6 runs on the same machine and competes for CPU
+- RSS: peak resident memory of the server process during the run
+
+| Variant | Batching | p50 ms | p95 ms | p99 ms | req/s | RSS MB | errors |
+|---|---|---|---|---|---|---|---|
+| PyTorch | off | 1313.6 | 1550.9 | 1604.8 | 24.0 | 616 | 0.00% |
+| ONNX fp32 | off | 774.9 | 949.3 | 997.7 | 41.7 | 206 | 0.00% |
+| ONNX int8 | off | 588.8 | 716.3 | 758.7 | 55.2 | 143 | 0.00% |
+| ONNX int8 | on, pad-to-longest | 1080.5 | 1408.8 | 1631.5 | 30.5 | 220 | 0.00% |
+| ONNX int8 | on, length-bucketed | 478.4 | 693.6 | 1715.3 | 66.5 | 177 | 0.00% |

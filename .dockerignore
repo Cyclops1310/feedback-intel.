@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!core/
+!api/
+!worker/
+!artifacts/model.int8.onnx
+!artifacts/tokenizer.json
+!artifacts/labels.json
+!artifacts/model_card.json
+**/__pycache__

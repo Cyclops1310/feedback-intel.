@@ -1,0 +1,40 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+
+  api:
+    build: .
+    image: feedback-intel:latest
+    ports: ["8000:8000"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      ORT_THREADS: ${API_ORT_THREADS:-4}
+    volumes: [jobdata:/data]
+    depends_on:
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/readyz')"]
+      interval: 10s
+      start_period: 20s
+
+  worker:
+    image: feedback-intel:latest
+    command: ["python", "-m", "worker.main"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      ORT_THREADS: ${WORKER_ORT_THREADS:-4}
+    volumes: [jobdata:/data]
+    depends_on:
+      redis: {condition: service_healthy}
+      api: {condition: service_started}  # api builds the image
+    stop_grace_period: 60s
+    # scale with: docker compose up --scale worker=3
+
+volumes:
+  jobdata:
+  redis-data:

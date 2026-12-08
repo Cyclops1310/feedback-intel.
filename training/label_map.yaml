@@ -1,0 +1,68 @@
+# Maps source labels to our topic taxonomy. An example gets every topic any of
+# its source labels maps to (multi-label).
+topics: [billing, delivery, app_bug, account, product_quality, support_experience]
+
+sources:
+  # https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
+  # Short, single-intent customer messages (templated, so it is the "easy" source).
+  bitext:
+    dataset: bitext/Bitext-customer-support-llm-chatbot-training-dataset
+    intents:
+      check_invoice: [billing]
+      get_invoice: [billing]
+      payment_issue: [billing]
+      check_payment_methods: [billing]
+      get_refund: [billing]
+      track_refund: [billing]
+      check_refund_policy: [billing]
+      check_cancellation_fee: [billing]
+      delivery_options: [delivery]
+      delivery_period: [delivery]
+      track_order: [delivery]
+      change_shipping_address: [delivery]
+      set_up_shipping_address: [delivery]
+      create_account: [account]
+      delete_account: [account]
+      edit_account: [account]
+      recover_password: [account]
+      registration_problems: [account]
+      switch_account: [account]
+      complaint: [support_experience]
+      contact_customer_service: [support_experience]
+      contact_human_agent: [support_experience]
+      # Kept as explicit "no topic" negatives (all-zero topic target).
+      cancel_order: []
+      change_order: []
+      place_order: []
+      newsletter_subscription: []
+      review: []
+
+  # https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets (English rows only)
+  # Long, multi-tag tickets. Tags are noisy: treat this as the "hard" source.
+  tickets:
+    dataset: Tobi-Bueck/customer-support-tickets
+    tags:
+      Billing: [billing]
+      Payment: [billing]
+      Refund: [billing]
+      Subscription: [billing]
+      Pricing: [billing]
+      Bug: [app_bug]
+      Crash: [app_bug]
+      Error: [app_bug]
+      Account: [account]
+      Login: [account]
+      Hardware: [product_quality]
+      Shipping: [delivery]
+      Delivery: [delivery]
+    queues:
+      Billing and Payments: [billing]
+      Returns and Exchanges: [product_quality]
+    # Tickets with no mapped tag/queue are dropped: an unmapped ticket is not
+    # evidence of "no topic", so using it as a negative would teach noise.
+    drop_unmapped: true
+
+sentiment:
+  # https://huggingface.co/datasets/SetFit/amazon_reviews_multi_en, label = stars - 1
+  dataset: SetFit/amazon_reviews_multi_en
+  stars_to_label: {1: negative, 2: negative, 3: neutral, 4: positive, 5: positive}

@@ -1,0 +1,183 @@
+{
+  "topic": {
+    "macro_f1": 0.9096207004228796,
+    "micro_f1": 0.9356209664725327,
+    "per_class": {
+      "billing": {
+        "precision": 0.948559670781893,
+        "recall": 0.9634273772204807,
+        "f1": 0.9559357179885951,
+        "support": 957
+      },
+      "delivery": {
+        "precision": 0.9976851851851852,
+        "recall": 0.9908045977011494,
+        "f1": 0.994232987312572,
+        "support": 435
+      },
+      "app_bug": {
+        "precision": 0.9099099099099099,
+        "recall": 0.9181818181818182,
+        "f1": 0.9140271493212669,
+        "support": 660
+      },
+      "account": {
+        "precision": 0.9766666666666667,
+        "recall": 0.9361022364217252,
+        "f1": 0.9559543230016313,
+        "support": 626
+      },
+      "product_quality": {
+        "precision": 0.6584158415841584,
+        "recall": 0.6244131455399061,
+        "f1": 0.6409638554216868,
+        "support": 213
+      },
+      "support_experience": {
+        "precision": 0.9932432432432432,
+        "recall": 1.0,
+        "f1": 0.9966101694915255,
+        "support": 294
+      }
+    },
+    "n": 3426
+  },
+  "sentiment": {
+    "macro_f1": 0.6993659440244503,
+    "accuracy": 0.7516290726817043,
+    "per_class": {
+      "negative": {
+        "precision": 0.7854630715123095,
+        "recall": 0.8395989974937343,
+        "f1": 0.8116293155663235,
+        "support": 1596
+      },
+      "neutral": {
+        "precision": 0.45718050065876153,
+        "recall": 0.43429286608260326,
+        "f1": 0.4454428754813864,
+        "support": 799
+      },
+      "positive": {
+        "precision": 0.860327868852459,
+        "recall": 0.8225705329153605,
+        "f1": 0.841025641025641,
+        "support": 1595
+      }
+    },
+    "confusion_matrix": [
+      [
+        1340,
+        211,
+        45
+      ],
+      [
+        284,
+        347,
+        168
+      ],
+      [
+        82,
+        201,
+        1312
+      ]
+    ],
+    "n": 3990
+  },
+  "thresholds": {
+    "billing": 0.35,
+    "delivery": 0.7,
+    "app_bug": 0.5,
+    "account": 0.35,
+    "product_quality": 0.4,
+    "support_experience": 0.7
+  },
+  "topic_by_source": {
+    "bitext": {
+      "macro_f1": 0.9967699388638873,
+      "micro_f1": 0.996969696969697,
+      "per_class": {
+        "billing": {
+          "precision": 0.9972375690607734,
+          "recall": 0.9986168741355463,
+          "f1": 0.9979267449896337,
+          "support": 723
+        },
+        "delivery": {
+          "precision": 0.9976851851851852,
+          "recall": 0.9930875576036866,
+          "f1": 0.9953810623556582,
+          "support": 434
+        },
+        "app_bug": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "account": {
+          "precision": 0.996219281663516,
+          "recall": 0.9981060606060606,
+          "f1": 0.9971617786187322,
+          "support": 528
+        },
+        "product_quality": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "support_experience": {
+          "precision": 0.9932432432432432,
+          "recall": 1.0,
+          "f1": 0.9966101694915255,
+          "support": 294
+        }
+      },
+      "n": 2401
+    },
+    "tickets": {
+      "macro_f1": 0.6166182750972318,
+      "micro_f1": 0.8340994567488508,
+      "per_class": {
+        "billing": {
+          "precision": 0.8064516129032258,
+          "recall": 0.8547008547008547,
+          "f1": 0.8298755186721992,
+          "support": 234
+        },
+        "delivery": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "app_bug": {
+          "precision": 0.9099099099099099,
+          "recall": 0.9181818181818182,
+          "f1": 0.9140271493212669,
+          "support": 660
+        },
+        "account": {
+          "precision": 0.8309859154929577,
+          "recall": 0.6020408163265306,
+          "f1": 0.6982248520710059,
+          "support": 98
+        },
+        "product_quality": {
+          "precision": 0.6584158415841584,
+          "recall": 0.6244131455399061,
+          "f1": 0.6409638554216868,
+          "support": 213
+        },
+        "support_experience": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "n": 1025
+    }
+  }
+}

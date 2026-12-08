@@ -1,0 +1,13 @@
+# Serving only (API + worker). Never add torch/transformers here.
+fastapi==0.137.1
+uvicorn==0.42.0
+onnxruntime==1.32.0
+tokenizers>=0.21
+numpy>=2.0
+redis==8.1.0
+pydantic-settings==2.13.1
+prometheus-client>=0.21
+# needed by FastAPI for multipart CSV upload
+python-multipart==0.0.22
+# parses core/urgency.yaml
+PyYAML==6.0.2
